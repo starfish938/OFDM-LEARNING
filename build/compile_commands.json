@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/OFDM/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -o CMakeFiles\\siso.dir\\src\\main.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\OFDM\\src\\main.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/OFDM/src/main.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/OFDM/build/CMakeFiles/siso.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/OFDM/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -o CMakeFiles\\siso.dir\\src\\transmitter.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\OFDM\\src\\transmitter.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/OFDM/src/transmitter.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/OFDM/build/CMakeFiles/siso.dir/src/transmitter.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/OFDM/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -o CMakeFiles\\siso.dir\\src\\channel.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\OFDM\\src\\channel.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/OFDM/src/channel.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/OFDM/build/CMakeFiles/siso.dir/src/channel.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/OFDM/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -o CMakeFiles\\siso.dir\\src\\receiver.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\OFDM\\src\\receiver.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/OFDM/src/receiver.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/OFDM/build/CMakeFiles/siso.dir/src/receiver.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/OFDM/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -o CMakeFiles\\siso.dir\\src\\sensing.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\OFDM\\src\\sensing.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/OFDM/src/sensing.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/OFDM/build/CMakeFiles/siso.dir/src/sensing.cpp.obj"
+}
+]

@@ -1,0 +1,7 @@
+# ninja log v7
+3	444	7939728274401580	CMakeFiles/siso.dir/src/main.cpp.obj	85121b12c54ef6b7
+30	436	7939717379946216	CMakeFiles/siso.dir/src/sensing.cpp.obj	a44ab3ac406edac1
+26	530	7939717379906206	CMakeFiles/siso.dir/src/channel.cpp.obj	6713370279fee8af
+28	562	7939717379926203	CMakeFiles/siso.dir/src/receiver.cpp.obj	4b575ff409607891
+24	578	7939717379886203	CMakeFiles/siso.dir/src/transmitter.cpp.obj	422a6f47039f3d10
+444	560	7939728278809138	siso.exe	e1acd259c7fe5a3
